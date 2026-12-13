@@ -270,6 +270,14 @@ Implemented and maintained core network services for the organization.
   <h2 id="projects">Projects</h2>
 </a>
 
+<div id="freebsd-contributions"></div>
+
+### [FreeBSD Contributions]({{< site >}}freebsd/) | 2021 - Present
+
+Kernel and userland contributions focused on the sound subsystem, OSS-compatible audio APIs,
+networking, hardware support, and documentation, including the FreeBSD Foundation-sponsored
+[pfctl-rs](https://github.com/pfctl-rs) project.
+
 <div id="maolan"></div>
 
 ### [Maolan](https://maolan.rs) - Real-Time Audio Processing Platform (Rust / C++) | 2018

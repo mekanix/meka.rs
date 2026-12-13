@@ -40,6 +40,11 @@ theme = 'm10c'
     url = "https://linkedin.com/in/goran-mekic"
 
   [[params.social]]
+    icon = "video"
+    name = "Videos"
+    url = "/videos/"
+
+  [[params.social]]
     icon = "rss"
     name = "RSS"
     url = "/index.xml"
@@ -51,14 +56,14 @@ theme = 'm10c'
     url = "/tags/"
 
   [[menu.main]]
+    identifier = "freebsd"
+    name = "FreeBSD"
+    url = "/freebsd/"
+
+  [[menu.main]]
     identifier = "resume"
     name = "Resume"
     url = "/resume/"
-
-  [[menu.main]]
-    identifier = "videos"
-    name = "Videos"
-    url = "/videos/"
 
 [permalinks]
   [permalinks.page]
